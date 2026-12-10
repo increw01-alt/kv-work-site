@@ -1,5 +1,5 @@
 document.addEventListener('click', (event) => {
-  const link = event.target.closest?.('a[href="https://chat-test.koreagift.cc/"]');
+  const link = event.target.closest?.('a[href="https://chat.koreagiftcard.co.kr/"]');
   if (!link) return;
   const params = { link_url: link.href, link_text: link.textContent.trim() };
   if (typeof window.gtag === 'function') {
